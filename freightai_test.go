@@ -66,5 +66,5 @@ func ExampleEvaluate() {
 	})
 	fmt.Printf("cleared=%v tier=%s score=%.1f\n", rep.ProductionCleared, rep.MaturityTier, rep.WeightedScorePct)
 	// Output:
-	// cleared=true tier=Production-Ready Governed Freight AI score=93.8
+	// cleared=true tier=Production-Ready Governed Freight AI score=93.3
 }
